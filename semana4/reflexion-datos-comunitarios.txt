@@ -1,8 +1,8 @@
 Reflexión sobre datos comunitarios organizados – Módulo 2 Semana 1 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Karen Ariza
+Fecha: 02/07/2026
+Nombre de la rama: karen_ariza
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,11 @@ En tu respuesta menciona al menos dos de estas ideas:
 - seguimiento
 - cultura de paz
 
-Respuesta:
+Respuesta: 
+Organizar los avisos, campañas y propuestas en datos claros que ayuda a que 
+toda la comunidad pueda acceder fácilmente a la información. Esto fortalece 
+la participación ciudadana, ya que las personas conocen las actividades y pueden involucrarse. 
+Asimismo, promueve la transparencia y genera mayor confianza entre los integrantes de la comunidad. 
+Contar con información verificable también contribuye a la prevención de la desinformación. El uso de un 
+lenguaje claro facilita la comprensión de los mensajes y permite hacer un mejor seguimiento de las 
+acciones. De esta manera, se fortalece la convivencia y se promueve una cultura de paz.

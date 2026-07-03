@@ -13,6 +13,11 @@
       "titulo": "Aviso de reunión comunitaria",
       "mensaje": "La próxima reunión será informada por los canales oficiales de la comunidad.",
       "categoria": "participacion"
+    },
+    {
+      "titulo": "Jornada de limpieza del parque",
+      "mensaje": "Invitamos a todos los vecinos a participar en la jornada de limpieza este sábado a las 8:00 a. m. Lleva guantes y una bolsa para residuos.",
+      "categoria": "medio-ambiente"
     }
   ]
   

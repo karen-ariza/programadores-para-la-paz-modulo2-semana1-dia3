@@ -1,47 +1,54 @@
 Conceptos básicos de JSON – Módulo 2 Semana 1 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Karen Ariza
+Fecha: 02/07/2026
+Nombre de la rama: karen_ariza
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JSON?
 
-Respuesta:
+Respuesta: JSON es un formato que permite guardar e intercambiar 
+información de manera organizada y fácil de leer tanto para las personas como para los programas.
 
 2. ¿Para qué sirve un archivo .json?
 
-Respuesta:
+Respuesta: Sirve para almacenar datos estructurados, como listas de usuarios, 
+avisos, campañas o cualquier otra información que una aplicación necesite utilizar.
 
 3. ¿Qué tipo de información comunitaria puede organizarse en JSON?
 
-Respuesta:
+Respuesta: Se pueden organizar avisos, campañas, eventos, propuestas, contactos, horarios y 
+cualquier información importante para la comunidad.
 
 4. ¿Qué es una clave dentro de JSON?
 
-Respuesta:
+Respuesta: Es el nombre que identifica un dato dentro de un objeto, por ejemplo: "titulo" o "mensaje"
 
 5. ¿Qué es un valor dentro de JSON?
 
-Respuesta:
+Respuesta: Es la información que corresponde a una clave, por ejemplo, el texto que se guarda en "titulo".
 
 6. ¿Qué diferencia hay entre texto simple y datos organizados en JSON?
 
-Respuesta:
+Respuesta: El texto simple solo contiene información escrita, mientras que JSON organiza los datos con 
+una estructura que facilita su lectura y procesamiento por los programas.
 
 7. ¿Qué hace JSON.parse?
 
-Respuesta:
+Respuesta: Convierte un texto en formato JSON en un objeto que JavaScript puede leer y utilizar.
 
 8. ¿Qué hace fs.readFileSync en esta práctica?
 
-Respuesta:
+Respuesta: Lee el contenido del archivo JSON desde el computador para que el programa 
+pueda utilizar la información.
 
 9. ¿Qué hace respuesta.json() en el cliente?
 
-Respuesta:
+Respuesta: Convierte la respuesta del servidor en un objeto JavaScript para que pueda 
+mostrarse en la página web.
 
 10. ¿Cómo ayuda JSON a organizar una plataforma comunitaria?
 
-Respuesta:
+Respuesta: Ayuda a guardar y compartir la información de forma ordenada, facilitando que 
+los usuarios consulten avisos, campañas y otros datos importantes de la comunidad.
